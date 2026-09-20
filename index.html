@@ -9,13 +9,98 @@
     body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
 
     /* Banner Section */
-    .banner { background: linear-gradient(135deg, #1e3a8a, #3b82f6, #06b6d4); color: white; padding: 60px 20px; text-align: left; }
-    .banner-content { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; max-width: 1200px; margin: 0 auto; }
-    .banner-text { flex: 1; min-width: 280px; }
-    .banner-text h1 { font-size: 3em; font-weight: 700; margin-bottom: 10px; }
-    .banner-text h2 { font-size: 1.5em; font-weight: 400; opacity: 0.95; margin-bottom: 20px; }
-    .banner-text p { font-size: 1.1em; opacity: 0.9; margin-bottom: 20px; color: white; }
-    .profile-photo { width: 180px; height: 180px; border-radius: 50%; border: 5px solid rgba(255,255,255,0.3); object-fit: cover; box-shadow: 0 8px 30px rgba(0,0,0,0.3); }
+    .banner {
+    background: linear-gradient(135deg, #06192d 0%, #0b2947 55%, #123d63 100%);
+    color: white;
+    padding: 70px 30px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 5px solid #c99a3d;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    right: -100px;
+    top: -180px;
+    border: 1px solid rgba(201,154,61,0.20);
+    border-radius: 50%;
+}
+
+.banner-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.banner-text {
+    max-width: 950px;
+}
+
+.banner-eyebrow {
+    color: #d8ae59;
+    font-size: 0.95em;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.banner-text h1 {
+    font-size: 3.5em;
+    font-weight: 700;
+    margin-bottom: 4px;
+    letter-spacing: 1px;
+}
+
+.banner-text h2 {
+    color: #d8ae59;
+    font-size: 1.45em;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.banner-tagline {
+    font-size: 2em !important;
+    font-weight: 600;
+    color: white !important;
+    margin-bottom: 12px !important;
+}
+
+.banner-description {
+    font-size: 1.05em !important;
+    color: rgba(255,255,255,0.82) !important;
+    max-width: 800px;
+    margin-bottom: 25px !important;
+}
+
+.skills-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.skill-tag {
+    background: rgba(255,255,255,0.07);
+    color: white;
+    padding: 7px 15px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    border: 1px solid rgba(216,174,89,0.55);
+}
+
+.founder-line {
+    color: #d8ae59 !important;
+    font-size: 0.95em !important;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin: 0 !important;
+}
 
     /* Skills Tags */
     .skills-tags { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
@@ -72,24 +157,41 @@
 <div class="banner">
     <div class="banner-content">
         <div class="banner-text">
-            <h1>Antenise Ellis</h1>
-            <h2>Business Intelligence Analyst | Data Analyst</h2>
-            <p>Transforming healthcare data into actionable insights through analytics and visualization.</p>
+
+            <div class="banner-eyebrow">
+                ANALYZE • VISUALIZE • OPTIMIZE • AUTOMATE
+            </div>
+
+            <h1>ANTENISE ELLIS</h1>
+
+            <h2>BUSINESS INTELLIGENCE • DATA ANALYTICS • OPERATIONS</h2>
+
+            <p class="banner-tagline">
+                Turning Data Into Decisions
+            </p>
+
+            <p class="banner-description">
+                Transforming complex data into actionable insights that support
+                smarter decisions, stronger operations, and measurable business impact.
+            </p>
+
             <div class="skills-tags">
                 <span class="skill-tag">Power BI</span>
                 <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Excel</span>
                 <span class="skill-tag">Python</span>
-                <span class="skill-tag">ETL</span>
                 <span class="skill-tag">Data Visualization</span>
-                <span class="skill-tag">Business Intelligence</span>
-                <span class="skill-tag">Supply Chain</span>
                 <span class="skill-tag">Healthcare Analytics</span>
+                <span class="skill-tag">Process Improvement</span>
             </div>
+
+            <p class="founder-line">
+                Founder, Antellis Data Consulting
+            </p>
+
         </div>
-        <img src="https://github.com/aj6567.png" alt="Antenise Ellis" class="profile-photo">
     </div>
 </div>
-
 <!-- Container -->
 <div class="container">
 
